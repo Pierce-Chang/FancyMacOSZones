@@ -1,0 +1,14 @@
+# SwiftPM build products and caches
+.build/
+.swiftpm/
+
+# App bundle, icon cache, self-test reports (scripts/build-app.sh, make selftest)
+build/
+
+# Xcode
+*.xcodeproj
+DerivedData/
+xcuserdata/
+
+# macOS
+.DS_Store
